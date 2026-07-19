@@ -1,0 +1,5 @@
+80d76278741d243fee2e9565cf3444239bc0e99e8f8c2e8baa243e9b1bff204c  firmware/prebuilt/with-lc/ComponentTester-1.49m-ST7735-Nano-LC.hex
+b028da18247e201b3d8f0503931471a0419b13ca430db0d229dce79ab440ca52  firmware/prebuilt/with-lc/ComponentTester-1.49m-ST7735-Nano-LC.eep
+a48b6b56e3301e1ca80402574b7c63bbb0da570765e3cb3abc07c1a88f596d9f  firmware/prebuilt/without-lc/ComponentTester-1.49m-ST7735-Nano.hex
+c0a970f90dfc09bb77bad4ad0348be60765a1507f72139318c9498a92b2c8d94  firmware/prebuilt/without-lc/ComponentTester-1.49m-ST7735-Nano.eep
+3b7f01514cdf8b2481271ae7ce3ed8eac5c782eae6c7720bf2cf36e948adb820  hardware/gerber-unverified/TransistorTester-1.49-UNVERIFIED-Gerber.zip

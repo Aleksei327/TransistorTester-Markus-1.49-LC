@@ -1,0 +1,22 @@
+# Raw acquisition folder: archives, extracted duplicates, and 435 MB video
+/sources/
+
+# Temporary inspection files
+/tmp/
+*.mp4
+
+# AVR build products
+firmware/source/**/ComponentTester
+firmware/source/**/*.o
+firmware/source/**/*.d
+firmware/source/**/*.hex
+firmware/source/**/*.eep
+firmware/source/**/*.lss
+firmware/source/**/*.map
+firmware/source/**/dep/
+
+# Editors and operating systems
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

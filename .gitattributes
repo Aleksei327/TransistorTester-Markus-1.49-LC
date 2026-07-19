@@ -1,0 +1,21 @@
+* text=auto
+
+*.c text eol=lf
+*.h text eol=lf
+*.S text eol=lf
+Makefile text eol=lf
+README text eol=lf
+CHANGES text eol=lf
+Clones text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+
+*.hex binary
+*.eep binary
+
+*.pdf binary
+*.jpg binary
+*.png binary
+*.zip binary
+*.rar binary
