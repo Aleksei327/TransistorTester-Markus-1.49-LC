@@ -11,7 +11,7 @@ This hardware adaptation, LC-meter integration, PCB work, photographs, and proje
 This repository is an unofficial derivative branch, not the official upstream project. See [CREDITS.md](CREDITS.md) for the complete project lineage.
 
 > [!CAUTION]
-> The **automatically generated Gerber archive** is not production-ready: EasyEDA reports 16 unfinished connections and 12 additional DRC violations. The author confirms that the printed EasyEDA copper artwork/PDF is correct and was used to make and solder the working board. This confirmation does not clear the generated Gerber ZIP for factory ordering.
+> The **automatically generated Gerber archive** is not production-ready.
 
 ![Finished component tester](media/photos/finished-tester.jpg)
 
